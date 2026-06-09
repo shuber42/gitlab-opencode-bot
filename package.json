@@ -1,0 +1,22 @@
+{
+  "name": "@paperclip/gitlab-opencode-bot",
+  "version": "0.1.0",
+  "description": "GitLab-opencode bot for managing TODO items from merge requests and issues",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "supertest": "^6.3.4"
+  },
+  "autoInstallPeers": "false"
+}
